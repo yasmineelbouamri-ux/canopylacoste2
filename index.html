@@ -14,50 +14,43 @@
         sceneFadeDuration: 1000
       },
       scenes: {
-        scene1: {
-          title: 'Entrée',
-          panorama: 'canopylacoste.jpg',
-          autoLoad: true,
-	  hotSpotDebug: true,
-          hotSpots: [
-            {
-              pitch: -9.1,
-              yaw: 0.075,
-              type: 'scene',
-              sceneId: 'scene2',
-              text: 'Aller pièce 2'
-            }
-          ]
-        },scene2: {
-          title: 'Entrée',
-          panorama: 'canopylacoste2.jpg',
-          autoLoad: true,
-	  hotSpotDebug: true,
-          hotSpots: [
-            {
-              pitch: -2.3,
-              yaw: -177,
-              type: 'scene',
-              sceneId: 'scene2',
-              text: 'Aller pièce 2'
-            }
-          ]
-        },
-        scene3: {
-          title: 'Salle',
-          panorama: 'canopylacoste3.jpg',
-          autoLoad: true,
-	  hotSpotDebug: true,
-          hotSpots: [
-            {
-              pitch: -3,
-              yaw: -0.45,
-              type: 'scene',
-              sceneId: 'scene1',
-              text: 'Retour pièce 1'
-            }
-          ]
-        }
+     scene1: {
+  title: 'Entrée',
+  panorama: 'canopylacoste.jpg',
+  autoLoad: true,
+  hotSpotDebug: true,
+  hotSpots: [
+    {
+      pitch: -9.1,
+      yaw: 0.075,
+      type: 'scene',
+      sceneId: 'scene2',
+      text: 'Aller vers Vue 2'
+    }
+  ]
+},
+scene2: {
+  title: 'Vue 2',
+  panorama: 'canopylacoste2.jpg',
+  autoLoad: true,
+  hotSpotDebug: true,
+  hotSpots: [
+    {
+      pitch: -2.3,
+      yaw: -177,
+      type: 'scene',
+      sceneId: 'scene1',
+      text: 'Retour Entrée'
+    },
+    {
+      pitch: -2.3,
+      yaw: 0,
+      type: 'scene',
+      sceneId: 'scene3',
+      text: 'Aller vers Salle'
+    }
+  ]
+}
       }
     });
   </script>
